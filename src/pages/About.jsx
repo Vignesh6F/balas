@@ -164,7 +164,7 @@ const About = () => {
     { id: 6, src: "/assets/6-NznDxTum.mp4" }
   ]
 
-  const heroImage = "/assets/3-CEGtPi4K.png"
+  const heroImage = "https://images.unsplash.com/photo-1545454675-3531b543be5d?q=80&w=800&auto=format&fit=crop"
 
   return (
     <div className="page-transition pt-24 font-sans bg-[#0a0b0e]">
