@@ -52,7 +52,7 @@ const VideoCard = ({ video }) => {
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className="relative group rounded-[2rem] overflow-hidden border border-white/5 bg-[#0d0d0d] shadow-2xl aspect-[9/16] max-h-[600px] w-full"
+      className="relative group rounded-[2rem] overflow-hidden border border-white/5 bg-white/[0.02] shadow-2xl aspect-[9/16] max-h-[600px] w-full"
     >
       <video
         ref={videoRef}
@@ -84,7 +84,7 @@ const VideoCard = ({ video }) => {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={togglePlay}
-                className="relative z-10 w-14 h-14 md:w-16 md:h-16 bg-[#00f0ff] rounded-full flex items-center justify-center shadow-xl cursor-pointer text-[#010100]"
+                className="relative z-10 w-14 h-14 md:w-16 md:h-16 bg-[#00f0ff] rounded-full flex items-center justify-center shadow-xl cursor-pointer text-[#0a0b0e]"
                 aria-label="Play video"
               >
                 <Play size={24} fill="currentColor" className="ml-1" />
@@ -167,7 +167,7 @@ const About = () => {
   const heroImage = "https://images.unsplash.com/photo-1545454675-3531b543be5d?q=80&w=800&auto=format&fit=crop"
 
   return (
-    <div className="page-transition pt-24 font-sans bg-[#0a0b0e]">
+    <div className="page-transition pt-28 md:pt-40 font-sans bg-[#0a0b0e]">
       {/* 1. About Hero Section */}
       <section ref={containerRef} className="bg-[#0a0b0e] py-20 px-6 relative overflow-hidden">
         {/* Parallax Background Text */}
@@ -176,7 +176,7 @@ const About = () => {
           className="absolute top-20 left-0 whitespace-nowrap opacity-[0.03] select-none pointer-events-none hidden lg:block"
         >
           <h2 className="text-[18rem] font-black text-white italic uppercase tracking-tighter">
-            BASSONWHEELS MADURAI BASS ON WHEELS
+            THIRUPATHI CAR DECORS MADURAI
           </h2>
         </motion.div>
 
@@ -215,8 +215,8 @@ const About = () => {
 
               {/* Bounce Badge */}
               <div className="absolute -top-6 -left-6 bg-[#00f0ff] p-6 rounded-2xl shadow-xl shadow-[#00f0ff]/20 animate-bounce">
-                <span className="text-[#010100] text-4xl font-black block leading-none">8+</span>
-                <span className="text-[#010100] text-[10px] font-bold uppercase tracking-widest block mt-1">
+                <span className="text-[#0a0b0e] text-4xl font-black block leading-none">8+</span>
+                <span className="text-[#0a0b0e] text-[10px] font-bold uppercase tracking-widest block mt-1">
                   Years of Trust
                 </span>
               </div>
@@ -238,7 +238,7 @@ const About = () => {
                 REDEFINING <span className="text-[#00f0ff]">ACOUSTIC</span> <br /> EXCELLENCE
               </h2>
               <p className="text-gray-400 text-lg leading-relaxed mb-10 border-l-4 border-[#0055ff] pl-6">
-                Bassonwheels isn't just a workshop; it's a sanctuary for car audio lovers. We blend precise soundproofing damping with tailor-made speaker enclosures to convert your vehicle cabin into a live concert stage.
+                Thirupathi Car Decors isn't just a workshop; it's a sanctuary for car audio lovers. We blend precise soundproofing damping with tailor-made speaker enclosures to convert your vehicle cabin into a live concert stage.
               </p>
 
               {/* Rating Bars */}
@@ -286,7 +286,7 @@ const About = () => {
                   href="/contact"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-transparent border-2 border-[#00f0ff] text-[#00f0ff] px-10 py-4 font-black uppercase tracking-widest text-xs hover:bg-[#00f0ff] hover:text-[#010100] transition-all"
+                  className="bg-transparent border-2 border-[#00f0ff] text-[#00f0ff] px-10 py-4 font-black uppercase tracking-widest text-xs hover:bg-[#00f0ff] hover:text-[#0a0b0e] transition-all"
                 >
                   Contact Us
                 </motion.a>
@@ -294,7 +294,7 @@ const About = () => {
                   href="tel:+919952456785"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-[#00f0ff] text-[#010100] px-10 py-4 font-black uppercase tracking-widest text-xs hover:bg-[#0055ff] hover:text-white transition-all"
+                  className="bg-[#00f0ff] text-[#0a0b0e] px-10 py-4 font-black uppercase tracking-widest text-xs hover:bg-[#0055ff] hover:text-white transition-all"
                 >
                   9952456785
                 </motion.a>
@@ -527,7 +527,7 @@ const About = () => {
           <div className="mt-20 flex flex-col items-center">
             <div className="h-[1px] w-40 bg-gradient-to-r from-transparent via-white/20 to-transparent mb-6" />
             <p className="text-gray-600 text-[10px] uppercase font-bold tracking-[0.3em]">
-              Bassonwheels Premium Showcase
+              Thirupathi Car Decors Premium Showcase
             </p>
           </div>
         </div>

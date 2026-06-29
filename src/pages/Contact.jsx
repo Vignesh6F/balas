@@ -23,7 +23,7 @@ const Contact = () => {
     
     // Construct pre-filled WhatsApp message URL
     const whatsappNumber = "919952456785"
-    const text = `*New Inquiry from Bassonwheels Website*
+    const text = `*New Inquiry from Thirupathi Car Decors Website*
 
 *Name:* ${formData.name}
 *Phone:* ${formData.phone}
@@ -38,7 +38,7 @@ const Contact = () => {
   const mapSrc = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4877.446142073373!2d78.03757097586269!3d9.882408175045322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00cf00592f020b%3A0x58e993a25e69fff3!2sCity%20Car%20Decors-Best%20Auto%20accessories%20Shop%20in%20Madurai%20%7C%20Multi%20Branded%20Car%20Accessories%20in%20Madurai%20%7C%20Auto%20Accessories%20Madurai!5e1!3m2!1sen!2sin!4v1774869380162!5m2!1sen!2sin"
 
   return (
-    <div className="page-transition pt-24 font-sans bg-[#0a0b0e] min-h-screen">
+    <div className="page-transition pt-28 md:pt-40 font-sans bg-[#0a0b0e] min-h-screen">
       {/* 1. Contact Form & Info (ng) */}
       <section className="bg-[#0a0b0e] pt-10 pb-16 px-6 relative overflow-hidden w-full">
         {/* Glow Effects */}
@@ -162,7 +162,7 @@ const Contact = () => {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   type="submit"
-                  className="w-full bg-[#00f0ff] text-[#010100] py-5 rounded-xl font-black uppercase tracking-[0.2em] text-sm flex items-center justify-center gap-3 hover:bg-white transition-all shadow-xl shadow-[#00f0ff]/10 cursor-pointer"
+                  className="w-full bg-[#00f0ff] text-[#0a0b0e] py-5 rounded-xl font-black uppercase tracking-[0.2em] text-sm flex items-center justify-center gap-3 hover:bg-white transition-all shadow-xl shadow-[#00f0ff]/10 cursor-pointer"
                 >
                   Send Message
                   <Send size={18} />
@@ -188,7 +188,7 @@ const Contact = () => {
                   </h3>
                   <div className="text-gray-400 text-sm leading-relaxed max-w-sm">
                     <p className="font-bold text-[#00f0ff] text-xs uppercase tracking-wider mb-0.5">Main Showroom:</p>
-                    <p className="mb-2">Bassonwheels, Near HP Petrol Bunk, Thanakkankulam, Madurai - 625006</p>
+                    <p className="mb-2">Thirupathi Car Decors, Near HP Petrol Bunk, Thanakkankulam, Madurai - 625006</p>
                     <p className="font-bold text-[#00f0ff] text-xs uppercase tracking-wider mb-0.5">Branch Showroom:</p>
                     <p>Near Seethalakshmi School, Thirunagar, Madurai</p>
                   </div>

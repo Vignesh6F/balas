@@ -1,175 +1,20 @@
-import React, { useState, useRef, useMemo } from 'react'
+import React, { useState, useRef, useMemo, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import * as Icons from 'lucide-react'
 import { 
   ChevronLeft, 
   ChevronRight, 
   Zap, 
   Sparkles, 
   Search, 
-  Disc, 
-  Layers, 
-  Volume2, 
-  Lightbulb, 
-  Wrench, 
-  Shield, 
-  Cpu, 
-  Sun, 
-  Package, 
-  Eye, 
-  Flag, 
-  SlidersHorizontal,
-  PhoneCall
+  SlidersHorizontal
 } from 'lucide-react'
 import BrandsSlider from '../components/BrandsSlider'
-
-// Categories & Products Data (Ab)
-const catalogData = [
-  {
-    id: 1,
-    category: "Interior Accessories",
-    icon: <Layers className="w-4 h-4" />,
-    items: [
-      { name: "Seat Cover", img: "/assets/1-bYWf4HfT.png" },
-      { name: "Steering Grip", img: "/assets/19-VdMyP-Rw.png" },
-      { name: "Arm Rest", img: "/assets/63-C9q6UM0R.png" },
-      { name: "Parcel Tray", img: "/assets/28-GZX5Hwbj.png" },
-      { name: "Top LED Light", img: "/assets/29-BHOQOUSC.png" },
-      { name: "Ambient Light", img: "/assets/40-CijEyNRW.png" },
-      { name: "Damping Sheet", img: "/assets/31-jDl7FtC9.png" },
-      { name: "Bonnet Damping", img: "/assets/32-D2W9uR4L.png" }
-    ]
-  },
-  {
-    id: 2,
-    category: "Car Mats",
-    icon: <Layers className="w-4 h-4 rotate-90" />,
-    items: [
-      { name: "Floor Mat", img: "/assets/2-B6rYHEy6.png" },
-      { name: "Noodles Mat", img: "/assets/58-C1E2gkSn.png" },
-      { name: "7D Mat", img: "/assets/59-BkKTd6SX.png" },
-      { name: "Lamination Mat", img: "/assets/60-De3TX4xl.png" },
-      { name: "MLF Mat", img: "/assets/61-BE3AqgQ1.png" },
-      { name: "PVC Mat", img: "/assets/62-BhV6iQLA.png" },
-      { name: "Dicky Mat", img: "/assets/27-DMaW7wGM.png" }
-    ]
-  },
-  {
-    id: 3,
-    category: "Infotainment & Audio",
-    icon: <Volume2 className="w-4 h-4" />,
-    items: [
-      { name: "Android System", img: "/assets/3-CPYZd_nC.png" },
-      { name: "Speaker 4”", img: "/assets/20-Dm0AnpGA.png" },
-      { name: "Speaker 6”", img: "/assets/21-CVh0ZuSy.png" },
-      { name: "Sub Woofer", img: "/assets/22-B7fnB7dr.png" },
-      { name: "Amplifier 4 Channel", img: "/assets/23-C_HByag0.png" },
-      { name: "Amplifier 2 Channel", img: "/assets/24-lkCI76Pm.png" },
-      { name: "Amp Wire Kit", img: "/assets/25-Dkz9lmGX.png" },
-      { name: "Tweeters", img: "/assets/41-XqGG7Pp4.png" },
-      { name: "Steering Control", img: "/assets/51-CjF5IHjh.png" }
-    ]
-  },
-  {
-    id: 4,
-    category: "Lighting Accessories",
-    icon: <Lightbulb className="w-4 h-4" />,
-    items: [
-      { name: "LED Bulb", img: "/assets/8-DAuCR8CJ.png" },
-      { name: "Fog Lamp Projector", img: "/assets/9-zaKs-zdM.png" },
-      { name: "OE Fog Lamp", img: "/assets/10-BqclAnb6.png" },
-      { name: "Matrix Light", img: "/assets/44-nWhmag7h.png" },
-      { name: "Head Light", img: "/assets/52-Cq7qeQPI.png" },
-      { name: "Tail Light", img: "/assets/53-CaG3OyNI.png" }
-    ]
-  },
-  {
-    id: 5,
-    category: "Exterior Styling",
-    icon: <Wrench className="w-4 h-4" />,
-    items: [
-      { name: "Roof Rail", img: "/assets/5-DD8yD6Wm.png" },
-      { name: "Spoiler", img: "/assets/6-Bt7-__NV.png" },
-      { name: "Door Visor (SL/BL)", img: "/assets/13-mqvDbgl2.png" },
-      { name: "Door Side Beading", img: "/assets/14-CLM3q-sk.png" },
-      { name: "Window Garnish", img: "/assets/15-C3UGJUOm.png" },
-      { name: "Chrome Kit", img: "/assets/16-DnOt6apS.png" },
-      { name: "Handle Chrome", img: "/assets/17-D_ggTBBb.png" },
-      { name: "Mirror Chrome", img: "/assets/18-C3sLIuJq.png" },
-      { name: "Shark Antenna", img: "/assets/38-DgLrGRqI.png" },
-      { name: "Wheel Cup", img: "/assets/35-CfIzWfCl.png" },
-      { name: "Wiper Plate", img: "/assets/36-c2cgH5H3.png" },
-      { name: "Number Plate Garnish", img: "/assets/34-BUy8TF9q.png" },
-      { name: "Number Plate Frame", img: "/assets/37-CVaT8D3x.png" },
-      { name: "Rear Bumper", img: "/assets/33-Ut66i83q.png" },
-      { name: "Alloy Wheels", img: "/assets/45-uJr9hL81.png" }
-    ]
-  },
-  {
-    id: 6,
-    category: "Safety & Security",
-    icon: <Shield className="w-4 h-4" />,
-    items: [
-      { name: "Dash Camera", img: "/assets/4-CL8uER4y.png" },
-      { name: "Reverse Horn", img: "/assets/30-Cs2EscGY.png" },
-      { name: "Rat Attack Machine", img: "/assets/39-O4zLp48Z.png" },
-      { name: "GPS Tracking", img: "/assets/48-ijEt_PfG.png" }
-    ]
-  },
-  {
-    id: 7,
-    category: "Electrical & Automation",
-    icon: <Cpu className="w-4 h-4" />,
-    items: [
-      { name: "Power Window", img: "/assets/46-CROEy2sM.png" },
-      { name: "Centre Lock", img: "/assets/47-DbtPmdmu.png" },
-      { name: "Folding Mirror", img: "/assets/50-3tVeteat.png" }
-    ]
-  },
-  {
-    id: 8,
-    category: "Sun Protection",
-    icon: <Sun className="w-4 h-4" />,
-    items: [
-      { name: "Side Sun Film", img: "/assets/11-DI6JnCAl.png" },
-      { name: "Windshield Sun Film", img: "/assets/12-Cbsrcl3w.png" }
-    ]
-  },
-  {
-    id: 9,
-    category: "Utility Accessories",
-    icon: <Package className="w-4 h-4" />,
-    items: [
-      { name: "Mud Flap", img: "/assets/26-AwS5FV6S.png" },
-      { name: "Luggage Carrier", img: "/assets/49-CNFmzbVo.png" },
-      { name: "Body Cover", img: "/assets/56-DKqC2sOI.png" },
-      { name: "Foot Patty", img: "/assets/57-Bipio2O4.png" }
-    ]
-  },
-  {
-    id: 10,
-    category: "Mirrors & Indicators",
-    icon: <Eye className="w-4 h-4" />,
-    items: [
-      { name: "Side Mirror", img: "/assets/54-DBAWBlka.png" },
-      { name: "Indicator", img: "/assets/55-DUnhM2tx.png" }
-    ]
-  },
-  {
-    id: 11,
-    category: "Horn & Flag Accessories",
-    icon: <Flag className="w-4 h-4" />,
-    items: [
-      { name: "Horn", img: "/assets/7-BfWn0IHm.png" },
-      { name: "Flag Post", img: "/assets/42-B2tINWLA.png" },
-      { name: "Flag Post Clamp", img: "/assets/43-B8KfN8Sg.png" }
-    ]
-  }
-]
 
 // Single Product Card Component (jb)
 const ProductCard = ({ product, categoryName }) => {
   const whatsappNumber = "919952456785"
-  const enquiryMessage = `Hi, I am interested in the *${product.name}* sound/styling upgrade from Bassonwheels.`
+  const enquiryMessage = `Hi, I am interested in the *${product.name}* sound/styling upgrade from Thirupathi Car Decors.`
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiryMessage)}`
 
   return (
@@ -178,8 +23,8 @@ const ProductCard = ({ product, categoryName }) => {
       initial={{ opacity: 0, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.95 }}
-      whileHover={{ y: -6 }}
-      className="group relative bg-white/[0.02] border border-white/5 hover:border-[#00f0ff]/30 rounded-2xl md:rounded-[2.5rem] overflow-hidden transition-all duration-500 shadow-xl hover:shadow-[0_0_30px_rgba(0,240,255,0.15)] flex flex-col justify-between"
+      whileHover={{ y: -5 }}
+      className="group relative bg-white/[0.02] border border-white/5 hover:border-[#00f0ff]/30 rounded-xl md:rounded-[2rem] overflow-hidden transition-all duration-500 shadow-xl hover:shadow-[0_0_30px_rgba(0,240,255,0.15)] flex flex-col justify-between"
     >
       {/* Image Container with Zoom */}
       <div className="relative aspect-[4/5] overflow-hidden bg-black/40">
@@ -190,10 +35,10 @@ const ProductCard = ({ product, categoryName }) => {
           loading="lazy"
         />
         {/* Dark Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0b0e] via-[#0a0b0e]/10 to-transparent opacity-90" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#000] via-transparent to-transparent opacity-80" />
         
         {/* Glow Sparkle Badge */}
-        <div className="absolute top-3 right-3 md:top-5 md:right-5 bg-[#00f0ff] text-black p-2 rounded-full scale-0 group-hover:scale-100 transition-transform duration-500 shadow-[0_0_15px_rgba(0,240,255,0.4)]">
+        <div className="absolute top-2 right-2 md:top-4 md:right-4 bg-[#00f0ff] text-black p-1.5 md:p-2 rounded-full scale-0 group-hover:scale-100 transition-transform duration-500 shadow-[0_0_15px_rgba(0,240,255,0.4)]">
           <Sparkles className="w-3 h-3 md:w-4 md:h-4 fill-current" />
         </div>
 
@@ -204,8 +49,8 @@ const ProductCard = ({ product, categoryName }) => {
       </div>
 
       {/* Info & Action Button */}
-      <div className="p-4 md:p-6 text-center flex flex-col items-center flex-1 justify-between gap-4">
-        <h4 className="text-white font-extrabold text-xs md:text-sm lg:text-base uppercase tracking-tight group-hover:text-[#00f0ff] transition-colors line-clamp-2 min-h-[36px] md:min-h-[48px] flex items-center justify-center">
+      <div className="p-3 md:p-5 text-center flex flex-col items-center flex-1 justify-between gap-4">
+        <h4 className="text-white font-bold text-[10px] sm:text-xs md:text-sm lg:text-base uppercase tracking-tight group-hover:text-[#00f0ff] transition-colors line-clamp-2 h-[2rem] md:h-[3rem] flex items-center justify-center">
           {product.name}
         </h4>
         
@@ -213,7 +58,7 @@ const ProductCard = ({ product, categoryName }) => {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full py-3 bg-white/5 hover:bg-[#00f0ff] hover:text-black text-white text-[9px] md:text-[10px] font-black uppercase tracking-widest rounded-xl transition-all border border-white/10 hover:border-transparent active:scale-95 text-center flex items-center justify-center gap-2 group-hover:shadow-[0_0_15px_rgba(0,240,255,0.2)]"
+          className="w-full py-2.5 md:py-3.5 bg-white/5 hover:bg-[#00f0ff] hover:text-black text-white text-[8px] md:text-[10px] font-black uppercase tracking-widest rounded-lg md:rounded-xl transition-all border border-white/10 hover:border-transparent active:scale-95 text-center flex items-center justify-center gap-2 group-hover:shadow-[0_0_15px_rgba(0,240,255,0.2)]"
         >
           Enquire Now
         </a>
@@ -223,43 +68,38 @@ const ProductCard = ({ product, categoryName }) => {
 }
 
 const Products = () => {
-  const [selectedCategory, setSelectedCategory] = useState(catalogData[0].category)
+  const [catalogData, setCatalogData] = useState([])
+  const [selectedCategory, setSelectedCategory] = useState("")
   const [searchQuery, setSearchQuery] = useState("")
   
   const gridRef = useRef(null)
   const tabsScrollRef = useRef(null)
 
-  // Memoized Search filter logic
-  const activeItemsWithCategory = useMemo(() => {
-    if (searchQuery.trim() === "") {
-      const activeCat = catalogData.find((cat) => cat.category === selectedCategory)
-      return (activeCat?.items || []).map(item => ({
-        ...item,
-        categoryName: activeCat.category
-      }))
-    } else {
-      // Search across all categories
-      const query = searchQuery.toLowerCase()
-      const matches = []
-      catalogData.forEach(cat => {
-        cat.items.forEach(item => {
-          if (item.name.toLowerCase().includes(query)) {
-            matches.append({
-              ...item,
-              categoryName: cat.category
-            })
-          }
-        })
+  // Fetch product catalog data at runtime
+  useEffect(() => {
+    fetch('/products.json')
+      .then(res => res.json())
+      .then(data => {
+        setCatalogData(data)
+        if (data.length > 0) {
+          setSelectedCategory(data[0].category)
+        }
       })
-      // wait, in JS it's matches.push, not matches.append!
-      return matches
-    }
-  }, [selectedCategory, searchQuery])
+      .catch(err => console.error("Error loading products:", err))
+  }, [])
 
-  // Custom function to return list (correct JS array push)
+  // Helper function to dynamically load Lucide icons
+  const getIcon = (iconName) => {
+    const IconComponent = Icons[iconName] || Icons.HelpCircle
+    return <IconComponent className="w-4 h-4" />
+  }
+
+  // Memoized Search filter logic
   const filteredProducts = useMemo(() => {
+    if (catalogData.length === 0) return []
+    const currentCatName = selectedCategory || catalogData[0].category
     if (searchQuery.trim() === "") {
-      const activeCat = catalogData.find((cat) => cat.category === selectedCategory)
+      const activeCat = catalogData.find((cat) => cat.category === currentCatName)
       return (activeCat?.items || []).map(item => ({
         ...item,
         categoryName: activeCat.category
@@ -279,7 +119,7 @@ const Products = () => {
       })
       return matches
     }
-  }, [selectedCategory, searchQuery])
+  }, [catalogData, selectedCategory, searchQuery])
 
   // Handles smooth scroll to top of grid when selecting categories
   const handleCategorySelect = (category) => {
@@ -306,10 +146,12 @@ const Products = () => {
   }
 
   const whatsappNumber = "919952456785"
-  const generalEnquiryUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi, I want to inquire about premium sound/styling upgrades for my car.")}`
+  const generalEnquiryUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi, I want to inquire about premium auto styling and sound upgrades for my car.")}`
+
+  const currentCategoryDisplay = selectedCategory || (catalogData[0] ? catalogData[0].category : "")
 
   return (
-    <div className="page-transition pt-24 font-sans bg-[#0a0b0e] min-h-screen text-white">
+    <div className="page-transition pt-28 md:pt-40 font-sans bg-[#0a0b0e] min-h-screen text-white">
       
       {/* 1. Futuristic Header Hero Block */}
       <section className="relative py-16 md:py-24 overflow-hidden border-b border-white/5 bg-gradient-to-b from-[#0a0b0e] to-black">
@@ -364,13 +206,13 @@ const Products = () => {
                   key={cat.id}
                   onClick={() => handleCategorySelect(cat.category)}
                   className={`w-full text-left px-5 py-4 rounded-xl text-xs font-black uppercase tracking-wider transition-all flex items-center gap-4 cursor-pointer border ${
-                    selectedCategory === cat.category && searchQuery.trim() === ""
+                    currentCategoryDisplay === cat.category && searchQuery.trim() === ""
                       ? "bg-[#00f0ff] text-black border-[#00f0ff] shadow-lg shadow-[#00f0ff]/10"
                       : "bg-transparent text-gray-400 hover:text-white border-transparent hover:bg-white/5"
                   }`}
                 >
-                  <span className={selectedCategory === cat.category && searchQuery.trim() === "" ? "text-black" : "text-[#00f0ff]"}>
-                    {cat.icon}
+                  <span className={currentCategoryDisplay === cat.category && searchQuery.trim() === "" ? "text-black" : "text-[#00f0ff]"}>
+                    {getIcon(cat.icon)}
                   </span>
                   <span className="flex-1 truncate">{cat.category}</span>
                 </button>
@@ -399,7 +241,7 @@ const Products = () => {
                     key={cat.id}
                     onClick={() => handleCategorySelect(cat.category)}
                     className={`whitespace-nowrap px-4 py-2.5 rounded-full text-[9px] font-black uppercase tracking-widest transition-all cursor-pointer ${
-                      selectedCategory === cat.category && searchQuery.trim() === ""
+                      currentCategoryDisplay === cat.category && searchQuery.trim() === ""
                         ? "bg-[#00f0ff] text-black"
                         : "bg-transparent text-gray-500 hover:text-white"
                     }`}
@@ -430,7 +272,7 @@ const Products = () => {
 
             <AnimatePresence mode="wait">
               <motion.div
-                key={selectedCategory + searchQuery}
+                key={currentCategoryDisplay + searchQuery}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -20 }}
@@ -475,7 +317,7 @@ const Products = () => {
               Found your <br className="hidden md:block" /> <span className="text-[#00f0ff]">Perfect Sound?</span>
             </h3>
             <p className="text-gray-500 max-w-xl font-medium text-sm md:text-lg">
-              Source any custom enclosure, high-end amplifier, or get professional tuning support from Bassonwheels.
+              Source any custom enclosure, high-end amplifier, or get professional tuning support from Thirupathi Car Decors.
             </p>
           </div>
           

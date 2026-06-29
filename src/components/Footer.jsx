@@ -10,7 +10,7 @@ const Footer = () => {
   }
 
   return (
-    <footer className="bg-[#050608] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans">
+    <footer className="bg-[#0a0b0e] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Col 1: About & Phone */}
@@ -18,14 +18,14 @@ const Footer = () => {
             <div className="flex items-center gap-2">
               <Volume2 className="text-[#00f0ff] w-8 h-8" />
               <span className="text-white text-2xl font-black tracking-tighter uppercase">
-                BASS <span className="text-[#00f0ff] font-bold">ON WHEELS</span>
+                THIRUPATHI <span className="text-[#00f0ff] font-bold">CAR DECORS</span>
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Bassonwheels is the premier car audio and automotive custom styling hub in Madurai, specializing in high-performance sound setups, damping soundproofing, and custom electronics.
+              Thirupathi Car Decors is the premier car audio and automotive custom styling hub in Madurai, specializing in high-performance sound setups, damping soundproofing, and custom electronics.
             </p>
             <a href="tel:+919952456785" className="flex items-center gap-5 mt-4 group">
-              <div className="w-8 h-8 bg-[#00f0ff] rounded-full flex items-center justify-center text-[#010100] shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-transform group-hover:scale-110">
+              <div className="w-8 h-8 bg-[#00f0ff] rounded-full flex items-center justify-center text-[#0a0b0e] shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-transform group-hover:scale-110">
                 <Phone size={12} fill="currentColor" />
               </div>
               <span className="text-white text-lg font-black tracking-tighter">
@@ -105,7 +105,7 @@ const Footer = () => {
                 <MapPin className="text-[#00f0ff] shrink-0 mt-1" size={20} />
                 <div className="text-gray-400 text-sm hover:text-white transition-colors">
                   <p className="font-bold text-white text-xs tracking-wider uppercase mb-1">Main Showroom:</p>
-                  <p className="mb-3">Bassonwheels, Near HP Petrol Bunk, Thanakkankulam, Madurai - 625006</p>
+                  <p className="mb-3">Thirupathi Car Decors, Near HP Petrol Bunk, Thanakkankulam, Madurai - 625006</p>
                   <p className="font-bold text-white text-xs tracking-wider uppercase mb-1">Branch Showroom:</p>
                   <p>Near Seethalakshmi School, Thirunagar, Madurai</p>
                 </div>
@@ -135,7 +135,7 @@ const Footer = () => {
         {/* Footer Bottom */}
         <div className="pt-10 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
           <p className="text-gray-500 text-xs font-bold uppercase tracking-widest">
-            &copy; {new Date().getFullYear()} <span className="text-[#00f0ff]">Bassonwheels</span>. All Rights Reserved.
+            &copy; {new Date().getFullYear()} <span className="text-[#00f0ff]">Thirupathi Car Decors</span>. All Rights Reserved.
           </p>
           
           {/* Social Icons */}

@@ -34,7 +34,7 @@ const AboutPreviewSection = () => {
             transition={{ delay: 0.5, type: 'spring' }}
             className="absolute -bottom-6 -right-6 z-20 bg-[#00f0ff] p-8 shadow-2xl shadow-[#00f0ff]/20"
           >
-            <div className="text-[#010100] text-center">
+            <div className="text-[#0a0b0e] text-center">
               <span className="text-5xl font-black block">8+</span>
               <span className="text-xs font-bold uppercase tracking-widest block">
                 Years Experience
@@ -65,7 +65,7 @@ const AboutPreviewSection = () => {
               REVOLUTIONIZING THE WAY YOU <span className="text-[#00f0ff]">LISTEN</span>
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed mb-10">
-              Bassonwheels is more than just a garage. We are audio enthusiasts who believe every car deserves a soul. From high-end interior damping and acoustics to precision digital sound tuning, we use cutting-edge tools to bring your acoustic dreams to life in Madurai.
+              Thirupathi Car Decors is more than just a garage. We are audio enthusiasts who believe every car deserves a soul. From high-end interior damping and acoustics to precision digital sound tuning, we use cutting-edge tools to bring your acoustic dreams to life in Madurai.
             </p>
 
             {/* Values Grid */}

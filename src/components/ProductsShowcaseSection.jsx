@@ -42,10 +42,10 @@ const ProductsShowcaseSection = () => {
             transition={{ duration: 0.8 }}
           >
             <h4 className="text-[#00f0ff] font-black tracking-widest uppercase text-xs mb-3">
-              Bassonwheels Showcase
+              Thirupathi Car Decors Showcase
             </h4>
             <h2 className="text-white text-4xl md:text-6xl font-black uppercase leading-none">
-              AUTO AUDIO <span className="text-[#00f0ff]">BASS ON</span> WHEELS
+              PREMIUM CAR STYLING <span className="text-[#00f0ff]">THIRUPATHI CAR</span> DECORS
             </h2>
           </motion.div>
           
@@ -82,10 +82,10 @@ const ProductsShowcaseSection = () => {
             </div>
             
             <div className="bg-white p-8 group-hover:bg-[#00f0ff] transition-colors duration-300">
-              <span className="text-[#0055ff] text-xs font-bold uppercase tracking-widest block mb-2 group-hover:text-[#010100]">
+              <span className="text-[#0055ff] text-xs font-bold uppercase tracking-widest block mb-2 group-hover:text-[#0a0b0e]">
                 {prod.category}
               </span>
-              <h3 className="text-[#010100] text-xl md:text-2xl font-black uppercase">
+              <h3 className="text-[#0a0b0e] text-xl md:text-2xl font-black uppercase">
                 {prod.title}
               </h3>
             </div>
@@ -112,7 +112,7 @@ const ProductsShowcaseSection = () => {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-[#00f0ff] text-[#010100] px-10 py-4 font-black uppercase tracking-tighter text-sm flex items-center gap-2 hover:bg-white transition-all shadow-xl shadow-[#00f0ff]/10"
+            className="bg-[#00f0ff] text-[#0a0b0e] px-10 py-4 font-black uppercase tracking-tighter text-sm flex items-center gap-2 hover:bg-white transition-all shadow-xl shadow-[#00f0ff]/10"
           >
             Explore Catalog
             <ArrowRight size={18} />

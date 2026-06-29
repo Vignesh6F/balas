@@ -54,7 +54,7 @@ const ServicesSection = () => {
             >
               {/* Icon Container */}
               <div className="absolute -top-10 left-1/2 -translate-x-1/2">
-                <div className="w-20 h-20 bg-[#00f0ff] rounded-full flex items-center justify-center text-[#010100] shadow-[0_0_25px_rgba(0,240,255,0.3)] group-hover:scale-110 group-hover:bg-white transition-all duration-300">
+                <div className="w-20 h-20 bg-[#00f0ff] rounded-full flex items-center justify-center text-[#0a0b0e] shadow-[0_0_25px_rgba(0,240,255,0.3)] group-hover:scale-110 group-hover:bg-white transition-all duration-300">
                   {service.icon}
                 </div>
               </div>

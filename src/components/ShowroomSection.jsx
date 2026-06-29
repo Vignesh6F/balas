@@ -46,7 +46,7 @@ const ShowroomSection = () => {
                 Main Showroom
               </h3>
               <p className="text-gray-400 leading-relaxed text-base mb-8">
-                Bassonwheels, Near HP Petrol Bunk, Thanakkankulam, Madurai, Tamil Nadu 625006
+                Thirupathi Car Decors, Near HP Petrol Bunk, Thanakkankulam, Madurai, Tamil Nadu 625006
               </p>
 
               <div className="space-y-4 border-t border-white/5 pt-6 text-sm text-gray-400">
@@ -70,7 +70,7 @@ const ShowroomSection = () => {
               target="_blank"
               rel="noreferrer"
               whileHover={{ scale: 1.05 }}
-              className="mt-8 w-full md:w-auto inline-flex items-center justify-center gap-3 bg-[#00f0ff] text-[#010100] px-8 py-4 font-black uppercase tracking-widest text-xs shadow-xl shadow-[#00f0ff]/10 hover:bg-white transition-all self-start"
+              className="mt-8 w-full md:w-auto inline-flex items-center justify-center gap-3 bg-[#00f0ff] text-[#0a0b0e] px-8 py-4 font-black uppercase tracking-widest text-xs shadow-xl shadow-[#00f0ff]/10 hover:bg-white transition-all self-start"
             >
               Get Directions
               <Navigation size={14} fill="currentColor" />
@@ -93,7 +93,7 @@ const ShowroomSection = () => {
                 Thirunagar Branch
               </h3>
               <p className="text-gray-400 leading-relaxed text-base mb-8">
-                Bassonwheels, Near Seethalakshmi School, Thirunagar, Madurai, Tamil Nadu
+                Thirupathi Car Decors, Near Seethalakshmi School, Thirunagar, Madurai, Tamil Nadu
               </p>
 
               <div className="space-y-4 border-t border-white/5 pt-6 text-sm text-gray-400">
@@ -117,7 +117,7 @@ const ShowroomSection = () => {
               target="_blank"
               rel="noreferrer"
               whileHover={{ scale: 1.05 }}
-              className="mt-8 w-full md:w-auto inline-flex items-center justify-center gap-3 bg-[#00f0ff] text-[#010100] px-8 py-4 font-black uppercase tracking-widest text-xs shadow-xl shadow-[#00f0ff]/10 hover:bg-white transition-all self-start"
+              className="mt-8 w-full md:w-auto inline-flex items-center justify-center gap-3 bg-[#00f0ff] text-[#0a0b0e] px-8 py-4 font-black uppercase tracking-widest text-xs shadow-xl shadow-[#00f0ff]/10 hover:bg-white transition-all self-start"
             >
               Get Directions
               <Navigation size={14} fill="currentColor" />

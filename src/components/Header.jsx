@@ -50,12 +50,12 @@ const Header = () => {
       <div className="bg-[#0a0b0e]/95 backdrop-blur-md border-b border-[#0055ff]/50 relative z-[110]">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 h-24 flex items-center justify-between">
           
-          {/* Logo Area: Text-based logo for Bassonwheels */}
+          {/* Logo Area: Text-based logo for Thirupathi Car Decors */}
           <div className="flex items-center gap-3">
             <a href="/" className="flex items-center gap-2 group">
               <Volume2 className="text-[#00f0ff] w-8 h-8 group-hover:scale-110 transition-transform" />
               <span className="text-white text-2xl font-black tracking-tighter uppercase">
-                BASS <span className="text-[#00f0ff] font-bold">ON WHEELS</span>
+                THIRUPATHI <span className="text-[#00f0ff] font-bold">CAR DECORS</span>
               </span>
             </a>
           </div>
@@ -79,7 +79,7 @@ const Header = () => {
               href="tel:9952456785"
               className="hidden sm:flex items-center gap-3 group"
             >
-              <div className="p-2.5 bg-[#00f0ff] rounded-full text-[#010100] group-hover:scale-110 transition-transform shadow-[0_0_15px_rgba(0,240,255,0.3)]">
+              <div className="p-2.5 bg-[#00f0ff] rounded-full text-[#0a0b0e] group-hover:scale-110 transition-transform shadow-[0_0_15px_rgba(0,240,255,0.3)]">
                 <Phone size={18} fill="currentColor" />
               </div>
               <span className="text-white font-black text-lg tracking-wider">

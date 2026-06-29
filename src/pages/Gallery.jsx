@@ -1,212 +1,17 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Camera, X, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react'
 
-const galleryImages = [
-  {
-    "id": 1,
-    "src": "/assets/1-Dpal0BQb.png",
-    "title": "Custom Leather Seat Covers"
-  },
-  {
-    "id": 2,
-    "src": "/assets/2-DRubvVLt.png",
-    "title": "Premium 7D Floor Mats"
-  },
-  {
-    "id": 3,
-    "src": "/assets/3-DBPyuzSt.png",
-    "title": "Android Infotainment Upgrade"
-  },
-  {
-    "id": 4,
-    "src": "/assets/4-ChoWzcGa.png",
-    "title": "Front & Rear Dash Camera Fitment"
-  },
-  {
-    "id": 5,
-    "src": "/assets/5-CV9AZrH_.png",
-    "title": "Side Window Sun Film"
-  },
-  {
-    "id": 7,
-    "src": "/assets/7-wsM9wK87.png",
-    "title": "Premium Dual Tone Horn Installation"
-  },
-  {
-    "id": 8,
-    "src": "/assets/8-D4rCFdfl.png",
-    "title": "High-End LED Headlight Upgrade"
-  },
-  {
-    "id": 10,
-    "src": "/assets/10-DugiFrG3.png",
-    "title": "Fog Lamp Projector Fitment"
-  },
-  {
-    "id": 12,
-    "src": "/assets/12-D1lO8Gyj.png",
-    "title": "Windshield Protective Film"
-  },
-  {
-    "id": 13,
-    "src": "/assets/13-BbsH8YX5.png",
-    "title": "Door Side Visors (SL/BL)"
-  },
-  {
-    "id": 14,
-    "src": "/assets/14-DJKYkmrd.png",
-    "title": "Side Beading Protection"
-  },
-  {
-    "id": 15,
-    "src": "/assets/15-DypylNuo.png",
-    "title": "Window Garnish Chrome Fitment"
-  },
-  {
-    "id": 16,
-    "src": "/assets/16-Ce827wVm.png",
-    "title": "Full Chrome Accessories Kit"
-  },
-  {
-    "id": 17,
-    "src": "/assets/17-lj9arveR.png",
-    "title": "Project #17"
-  },
-  {
-    "id": 18,
-    "src": "/assets/18-BqEs4p7-.png",
-    "title": "Project #18"
-  },
-  {
-    "id": 19,
-    "src": "/assets/19-ChYc24-E.png",
-    "title": "Project #19"
-  },
-  {
-    "id": 20,
-    "src": "/assets/20-DgqWHXdQ.png",
-    "title": "Premium Speakers Installation"
-  },
-  {
-    "id": 23,
-    "src": "/assets/23-EiK8jHdS.png",
-    "title": "Project #23"
-  },
-  {
-    "id": 24,
-    "src": "/assets/24-KFgf7yqp.png",
-    "title": "Project #24"
-  },
-  {
-    "id": 25,
-    "src": "/assets/25-UcBEz3E5.png",
-    "title": "Project #25"
-  },
-  {
-    "id": 26,
-    "src": "/assets/26-BK2T3CJb.png",
-    "title": "OE Mud Flaps Set"
-  },
-  {
-    "id": 27,
-    "src": "/assets/27-gyIlYzmS.png",
-    "title": "Project #27"
-  },
-  {
-    "id": 30,
-    "src": "/assets/30-CY6UMqZF.png",
-    "title": "Reverse Parking Horn"
-  },
-  {
-    "id": 31,
-    "src": "/assets/31-CWXOxJ1-.png",
-    "title": "Project #31"
-  },
-  {
-    "id": 32,
-    "src": "/assets/32-dB1ZfmTM.png",
-    "title": "Project #32"
-  },
-  {
-    "id": 33,
-    "src": "/assets/33-DDWc774z.png",
-    "title": "Rear Bumper Guard Fitment"
-  },
-  {
-    "id": 34,
-    "src": "/assets/34-ATW6KQdF.png",
-    "title": "Project #34"
-  },
-  {
-    "id": 35,
-    "src": "/assets/35-QEGDMoxK.png",
-    "title": "Project #35"
-  },
-  {
-    "id": 38,
-    "src": "/assets/38-DQdysJoW.png",
-    "title": "Shark Fin Antenna Installation"
-  },
-  {
-    "id": 40,
-    "src": "/assets/40-Cc_14w9L.png",
-    "title": "Multi-Color Ambient Lighting"
-  },
-  {
-    "id": 41,
-    "src": "/assets/41-BaH-Uvdj.png",
-    "title": "Project #41"
-  },
-  {
-    "id": 42,
-    "src": "/assets/42-Drw44yqM.png",
-    "title": "Project #42"
-  },
-  {
-    "id": 43,
-    "src": "/assets/43-ZQ6JT_dS.png",
-    "title": "Project #43"
-  },
-  {
-    "id": 44,
-    "src": "/assets/44-DTo43ccR.png",
-    "title": "Matrix LED Indicator Strip"
-  },
-  {
-    "id": 45,
-    "src": "/assets/45-CCyU_l5r.png",
-    "title": "Sports Alloy Wheels Fitment"
-  },
-  {
-    "id": 46,
-    "src": "/assets/46-DxmpdwUB.png",
-    "title": "Power Window Automation Kit"
-  },
-  {
-    "id": 47,
-    "src": "/assets/47-CZ-18oEB.png",
-    "title": "Central Door Locking System"
-  },
-  {
-    "id": 48,
-    "src": "/assets/48-uZ2r7UE8.png",
-    "title": "Project #48"
-  },
-  {
-    "id": 49,
-    "src": "/assets/49-K4j027z4.png",
-    "title": "Heavy Duty Luggage Carrier"
-  },
-  {
-    "id": 50,
-    "src": "/assets/50-BvO4UYo0.png",
-    "title": "Automatic Folding Side Mirrors"
-  }
-]
-
 const Gallery = () => {
+  const [galleryImages, setGalleryImages] = useState([])
   const [lightboxIndex, setLightboxIndex] = useState(null)
+
+  useEffect(() => {
+    fetch('/gallery.json')
+      .then(res => res.json())
+      .then(data => setGalleryImages(data))
+      .catch(err => console.error("Error loading gallery:", err))
+  }, [])
 
   const openLightbox = (index) => {
     setLightboxIndex(index)
@@ -227,7 +32,7 @@ const Gallery = () => {
   }
 
   return (
-    <div className="page-transition pt-24 font-sans bg-[#0a0b0e] min-h-screen">
+    <div className="page-transition pt-28 md:pt-40 font-sans bg-[#0a0b0e] min-h-screen">
       {/* Background Glow */}
       <div className="absolute top-0 right-0 w-80 h-80 bg-[#00f0ff]/5 blur-[100px] rounded-full pointer-events-none" />
 
@@ -314,7 +119,7 @@ const Gallery = () => {
 
       {/* Lightbox Modal */}
       <AnimatePresence>
-        {lightboxIndex !== null && (
+        {lightboxIndex !== null && galleryImages[lightboxIndex] && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

@@ -59,7 +59,7 @@ const HeroSlider = () => {
         >
           <img
             src={sliderData[current].image}
-            alt="Bassonwheels Audio Slider"
+            alt="Thirupathi Car Decors Audio Slider"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-transparent to-black/90" />
@@ -139,7 +139,7 @@ const HeroSlider = () => {
                 href="/contact"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="mt-8 md:mt-12 bg-[#00f0ff] text-[#010100] px-8 md:px-14 py-3.5 md:py-4 font-black uppercase tracking-widest text-xs md:text-sm hover:bg-white transition-all shadow-[0_10px_30px_rgba(0,240,255,0.3)] inline-block"
+                className="mt-8 md:mt-12 bg-[#00f0ff] text-[#0a0b0e] px-8 md:px-14 py-3.5 md:py-4 font-black uppercase tracking-widest text-xs md:text-sm hover:bg-white transition-all shadow-[0_10px_30px_rgba(0,240,255,0.3)] inline-block"
               >
                 APPOINTMENT
               </motion.a>
@@ -169,14 +169,14 @@ const HeroSlider = () => {
       <div className="absolute bottom-8 right-1/2 translate-x-1/2 md:translate-x-0 md:right-12 z-20 flex gap-4">
         <button
           onClick={handlePrev}
-          className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#00f0ff] hover:text-[#010100] transition-all bg-black/30 backdrop-blur-sm"
+          className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#00f0ff] hover:text-[#0a0b0e] transition-all bg-black/30 backdrop-blur-sm"
           aria-label="Previous slide"
         >
           <ChevronLeft size={24} />
         </button>
         <button
           onClick={handleNext}
-          className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#00f0ff] hover:text-[#010100] transition-all bg-black/30 backdrop-blur-sm"
+          className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#00f0ff] hover:text-[#0a0b0e] transition-all bg-black/30 backdrop-blur-sm"
           aria-label="Next slide"
         >
           <ChevronRight size={24} />

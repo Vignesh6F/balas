@@ -76,7 +76,7 @@ const CallToActionBanner = () => {
             href="/contact"
             whileHover={{ scale: 1.05, boxShadow: "0 0 30px rgba(0, 240, 255, 0.4)" }}
             whileTap={{ scale: 0.95 }}
-            className="bg-[#00f0ff] text-[#010100] px-10 py-5 font-black uppercase tracking-widest text-sm flex items-center gap-3 transition-all rounded-sm shadow-xl inline-flex"
+            className="bg-[#00f0ff] text-[#0a0b0e] px-10 py-5 font-black uppercase tracking-widest text-sm flex items-center gap-3 transition-all rounded-sm shadow-xl inline-flex"
           >
             <Calendar size={20} />
             Book Appointment
@@ -84,7 +84,7 @@ const CallToActionBanner = () => {
 
           {/* Call Us Button */}
           <a href="tel:9952456785" className="flex items-center gap-4 text-white hover:text-[#00f0ff] transition-all group">
-            <div className="w-14 h-14 rounded-full border-2 border-[#00f0ff] flex items-center justify-center text-[#00f0ff] group-hover:bg-[#00f0ff] group-hover:text-[#010100] transition-all duration-300">
+            <div className="w-14 h-14 rounded-full border-2 border-[#00f0ff] flex items-center justify-center text-[#00f0ff] group-hover:bg-[#00f0ff] group-hover:text-[#0a0b0e] transition-all duration-300">
               <PhoneCall size={22} />
             </div>
             <div className="text-left">

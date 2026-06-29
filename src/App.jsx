@@ -11,7 +11,7 @@ import Contact from './pages/Contact'
 function App() {
   return (
     <Router>
-      <div className="flex flex-col min-h-screen bg-[#010100] text-white selection:bg-[#f0ca54]/30 selection:text-[#f0ca54]">
+      <div className="flex flex-col min-h-screen bg-[#0a0b0e] text-white selection:bg-[#00f0ff]/30 selection:text-[#00f0ff]">
         {/* Header navigation */}
         <Header />
         

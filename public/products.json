@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "Interior Accessories",
+    "icon": "Layers",
+    "items": [
+      { "name": "Seat Cover", "img": "/assets/1-bYWf4HfT.png" },
+      { "name": "Steering Grip", "img": "/assets/19-VdMyP-Rw.png" },
+      { "name": "Arm Rest", "img": "/assets/63-C9q6UM0R.png" },
+      { "name": "Parcel Tray", "img": "/assets/28-GZX5Hwbj.png" },
+      { "name": "Top LED Light", "img": "/assets/29-BHOQOUSC.png" },
+      { "name": "Ambient Light", "img": "/assets/40-CijEyNRW.png" },
+      { "name": "Damping Sheet", "img": "/assets/31-jDl7FtC9.png" },
+      { "name": "Bonnet Damping", "img": "/assets/32-D2W9uR4L.png" }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Car Mats",
+    "icon": "Layers",
+    "items": [
+      { "name": "Floor Mat", "img": "/assets/2-B6rYHEy6.png" },
+      { "name": "Noodles Mat", "img": "/assets/58-C1E2gkSn.png" },
+      { "name": "7D Mat", "img": "/assets/59-BkKTd6SX.png" },
+      { "name": "Lamination Mat", "img": "/assets/60-De3TX4xl.png" },
+      { "name": "MLF Mat", "img": "/assets/61-BE3AqgQ1.png" },
+      { "name": "PVC Mat", "img": "/assets/62-BhV6iQLA.png" },
+      { "name": "Dicky Mat", "img": "/assets/27-DMaW7wGM.png" }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Infotainment & Audio",
+    "icon": "Volume2",
+    "items": [
+      { "name": "Android System", "img": "/assets/3-CPYZd_nC.png" },
+      { "name": "Speaker 4”", "img": "/assets/20-Dm0AnpGA.png" },
+      { "name": "Speaker 6”", "img": "/assets/21-CVh0ZuSy.png" },
+      { "name": "Sub Woofer", "img": "/assets/22-B7fnB7dr.png" },
+      { "name": "Amplifier 4 Channel", "img": "/assets/23-C_HByag0.png" },
+      { "name": "Amplifier 2 Channel", "img": "/assets/24-lkCI76Pm.png" },
+      { "name": "Amp Wire Kit", "img": "/assets/25-Dkz9lmGX.png" },
+      { "name": "Tweeters", "img": "/assets/41-XqGG7Pp4.png" },
+      { "name": "Steering Control", "img": "/assets/51-CjF5IHjh.png" }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Lighting Accessories",
+    "icon": "Lightbulb",
+    "items": [
+      { "name": "LED Bulb", "img": "/assets/8-DAuCR8CJ.png" },
+      { "name": "Fog Lamp Projector", "img": "/assets/9-zaKs-zdM.png" },
+      { "name": "OE Fog Lamp", "img": "/assets/10-BqclAnb6.png" },
+      { "name": "Matrix Light", "img": "/assets/44-nWhmag7h.png" },
+      { "name": "Head Light", "img": "/assets/52-Cq7qeQPI.png" },
+      { "name": "Tail Light", "img": "/assets/53-CaG3OyNI.png" }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Exterior Styling",
+    "icon": "Wrench",
+    "items": [
+      { "name": "Roof Rail", "img": "/assets/5-DD8yD6Wm.png" },
+      { "name": "Spoiler", "img": "/assets/6-Bt7-__NV.png" },
+      { "name": "Door Visor (SL/BL)", "img": "/assets/13-mqvDbgl2.png" },
+      { "name": "Door Side Beading", "img": "/assets/14-CLM3q-sk.png" },
+      { "name": "Window Garnish", "img": "/assets/15-C3UGJUOm.png" },
+      { "name": "Chrome Kit", "img": "/assets/16-DnOt6apS.png" },
+      { "name": "Handle Chrome", "img": "/assets/17-D_ggTBBb.png" },
+      { "name": "Mirror Chrome", "img": "/assets/18-C3sLIuJq.png" },
+      { "name": "Shark Antenna", "img": "/assets/38-DgLrGRqI.png" },
+      { "name": "Wheel Cup", "img": "/assets/35-CfIzWfCl.png" },
+      { "name": "Wiper Plate", "img": "/assets/36-c2cgH5H3.png" },
+      { "name": "Number Plate Garnish", "img": "/assets/34-BUy8TF9q.png" },
+      { "name": "Number Plate Frame", "img": "/assets/37-CVaT8D3x.png" },
+      { "name": "Rear Bumper", "img": "/assets/33-Ut66i83q.png" },
+      { "name": "Alloy Wheels", "img": "/assets/45-uJr9hL81.png" }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Safety & Security",
+    "icon": "Shield",
+    "items": [
+      { "name": "Dash Camera", "img": "/assets/4-CL8uER4y.png" },
+      { "name": "Reverse Horn", "img": "/assets/30-Cs2EscGY.png" },
+      { "name": "Rat Attack Machine", "img": "/assets/39-O4zLp48Z.png" },
+      { "name": "GPS Tracking", "img": "/assets/48-ijEt_PfG.png" }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Electrical & Automation",
+    "icon": "Cpu",
+    "items": [
+      { "name": "Power Window", "img": "/assets/46-CROEy2sM.png" },
+      { "name": "Centre Lock", "img": "/assets/47-DbtPmdmu.png" },
+      { "name": "Folding Mirror", "img": "/assets/50-3tVeteat.png" }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Sun Protection",
+    "icon": "Sun",
+    "items": [
+      { "name": "Side Sun Film", "img": "/assets/11-DI6JnCAl.png" },
+      { "name": "Windshield Sun Film", "img": "/assets/12-Cbsrcl3w.png" }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Utility Accessories",
+    "icon": "Package",
+    "items": [
+      { "name": "Mud Flap", "img": "/assets/26-AwS5FV6S.png" },
+      { "name": "Luggage Carrier", "img": "/assets/49-CNFmzbVo.png" },
+      { "name": "Body Cover", "img": "/assets/56-DKqC2sOI.png" },
+      { "name": "Foot Patty", "img": "/assets/57-Bipio2O4.png" }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Mirrors & Indicators",
+    "icon": "Eye",
+    "items": [
+      { "name": "Side Mirror", "img": "/assets/54-DBAWBlka.png" },
+      { "name": "Indicator", "img": "/assets/55-DUnhM2tx.png" }
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Horn & Flag Accessories",
+    "icon": "Flag",
+    "items": [
+      { "name": "Horn", "img": "/assets/7-BfWn0IHm.png" },
+      { "name": "Flag Post", "img": "/assets/42-B2tINWLA.png" },
+      { "name": "Flag Post Clamp", "img": "/assets/43-B8KfN8Sg.png" }
+    ]
+  }
+]
