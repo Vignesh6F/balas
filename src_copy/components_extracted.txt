@@ -1,0 +1,26 @@
+
+======================================
+Searching for component 'About' (oy)
+======================================
+Could not find definition
+
+======================================
+Searching for component 'Products' (Nb)
+======================================
+Could not find definition
+
+======================================
+Searching for component 'Gallery' (kb)
+======================================
+Found arrow function at position 620047
+kb=()=>(0,Y.jsxs)(`section`,{className:`bg-[#010100] pb-14 pt-10 px-6 relative overflow-hidden font-sans`,children:[(0,Y.jsx)(`div`,{className:`absolute top-0 right-0 w-80 h-80 bg-[#f0ca54]/5 blur-[100px] rounded-full pointer-events-none`}),(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto`,children:[(0,Y.jsxs)(`div`,{className:`text-center mb-20`,children:[(0,Y.jsx)(Z.h4,{initial:{opacity:0,y:20},whileInView:{opacity:1,y:0},className:`text-[#f0ca54] font-black tracking-[0.4em] uppercase text-xs mb-4`,children:`Showcase`}),(0,Y.jsxs)(Z.h2,{initial:{opacity:0,scale:.9},whileInView:{opacity:1,scale:1},className:`text-white text-4xl md:text-6xl font-black uppercase tracking-tighter`,children:[`OUR RECENT `,(0,Y.jsx)(`span`,{className:`text-[#f0ca54]`,children:`WORK`})]}),(0,Y.jsxs)(`div`,{className:`flex items-center justify-center gap-3 mt-6`,children:[(0,Y.jsx)(`div`,{className:`h-[2px] w-12 bg-[#926a19]`}),(0,Y.jsx)(Vm,{className:`text-[#f0ca54]`,size:20}),(0,Y.jsx)(`div`,{className:`h-[2px] w-12 bg-[#926a19]`})]})]}),(0,Y.jsx)(`div`,{className:`gallery-wrapper`,children:(0,Y.jsx)(_b,{speed:500,plugins:[xb,Eb],elementClassNames:`columns-1 md:columns-2 lg:columns-3 gap-6`,children:Ob.map((e,t)=>(0,Y.jsxs)(Z.a,{href:e.src,initial:{opacity:0,y:30},whileInView:{opacity:1,y:0},transition:{delay:t*.05},className:`relative mb-6 block group overflow-hidden rounded-2xl break-inside-avoid border border-white/10`,children:[(0,Y.jsx)(`img`,{src:e.src,alt:e.title,className:`w-full h-auto object-cover grayscale-[30%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700`}),(0,Y.jsxs)(`div`,{className:`absolute inset-0 bg-gradient-to-t from-[#010100] via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8`,children:[(0,Y.jsxs)(`div`,{className:`transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500`,children:[(0,Y.jsx)(`p`,{className:`text-[#f0ca54] font-black uppercase text-xs tracking-widest mb-2`,children:`View Project`}),(0,Y.jsx)(`h3`,{className:`text-white text-xl font-black uppercase tracking-tighter`,children:e.title})]}),(0,Y.jsx)(`div`,{className:`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 bg-[#f0ca54] rounded-full flex items-center justify-center text-[#010100] scale-0 group-hover:scale-100 transition-transform duration-500 delay-100`,children:(0,Y.jsx)(th,{size:24,strokeWidth:3})})]}),(0,Y.jsx)(`div`,{className:`absolute inset-0 border-2 border-transparent group-hover:border-[#f0ca54]/30 rounded-2xl transition-colors duration-500`})]},e.id))})}),(0,Y.jsx)(`div`,{className:`mt-16 text-center`,children:(0,Y.jsx)(Z.button,{whileHover:{scale:1.05},whileTap:{scale:.95},className:`bg-transparent border border-[#926a19] text-gray-400 px-12 py-4 font-black uppercase tracking-widest text-xs hover:border-[#f0ca54] hover:text-[#f0ca54] transition-all`,children:`Follow Us On Instagram`})})]})]}),Ab=[{id:1,category:`Interi
+
+======================================
+Searching for component 'Contact' (ig)
+======================================
+Could not find definition
+
+======================================
+Searching for component 'Home' ($h)
+======================================
+Could not find definition

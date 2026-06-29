@@ -1,0 +1,165 @@
+
+======================================
+Occurrences of 'qh' in index.js
+======================================
+Occurrence 1 at 369732:
+0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0`,key:`1r0f0z`}],[`circle`,{cx:`12`,cy:`10`,r:`3`,key:`ilqhr7`}]]),th=Q(`maximize-2`,[[`path`,{d:`M15 3h6v6`,key:`1q9fwt`}],[`path`,{d:`m21 3-7 7`,key:`1l2asr`}],[`path`,{d:`m3 21 7-7`,key:`tjx5ai`}],[`path`,{d:`M9 21H3v-6`,key:`wtvkvv`}]]),nh=Q(`message-square`,[[`path`,{d:`M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286
+Occurrence 2 at 397085:
+intaining all car accessories to keep your ride stylish and safe.`,image:`/assets/4-vipxVFB3.jpg`}],qh=()=>{let[e,t]=(0,b.useState)(0),n=()=>t(e=>e===Kh.length-1?0:e+1);return(0,b.useEffect)(()=>{let e=setInterval(n,6e3);return()=>clearInterval(e)},[]),(0,Y.jsxs)(`div`,{className:`relative h-[60vh] md:h-screen w-full bg-[#010100] overflow-hidden font-sans`,children:[(0,Y.jsx)(Ad,{mode:`wait`,child
+Occurrence 3 at 412090:
+l duration-500`})})]},e.id))})]})]});function $h(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(qh,{}),(0,Y.jsx)(Qh,{}),(0,Y.jsx)(bh,{}),(0,Y.jsx)(Xh,{}),(0,Y.jsx)(xh,{}),(0,Y.jsx)(Th,{}),(0,Y.jsx)(Jh,{})]})}var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Qh' in index.js
+======================================
+Occurrence 1 at 410146:
+tective accessories from the best auto accessories shop in Madurai.`,icon:(0,Y.jsx)(qm,{size:32})}],Qh=()=>(0,Y.jsxs)(`section`,{className:`bg-[#010100] py-24 px-6 relative overflow-hidden`,children:[(0,Y.jsx)(`div`,{className:`absolute top-0 left-1/2 -translate-x-1/2 w-full h-1 bg-gradient-to-r from-transparent via-[#926a19]/40 to-transparent`}),(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto`,chi
+Occurrence 2 at 412107:
+})]},e.id))})]})]});function $h(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(qh,{}),(0,Y.jsx)(Qh,{}),(0,Y.jsx)(bh,{}),(0,Y.jsx)(Xh,{}),(0,Y.jsx)(xh,{}),(0,Y.jsx)(Th,{}),(0,Y.jsx)(Jh,{})]})}var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:[(0,Y.jsxs)(`div`
+
+======================================
+Occurrences of 'bh' in index.js
+======================================
+Occurrence 1 at 372840:
+0 0 .976 1.696A5 5 0 0 1 17 21.978`,key:`rfe1zi`}],[`path`,{d:`M18 9h1.5a1 1 0 0 0 0-5H18`,key:`7xy6bh`}],[`path`,{d:`M4 22h16`,key:`57wxv0`}],[`path`,{d:`M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z`,key:`1mhfuq`}],[`path`,{d:`M6 9H4.5a1 1 0 0 1 0-5H6`,key:`tex48p`}]]),ph=Q(`users`,[[`path`,{d:`M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2`,key:`1yyitq`}],[`path`,{d:`M16 3.128a4 4 0 0 1 0 7.7
+Occurrence 2 at 378462:
+ssName:`text-[#f0ca54]`,children:`10:00 AM - 05:00 PM`})]})]})]})})]})},yh=`/assets/1-DzjpH4jA.png`,bh=()=>(0,Y.jsx)(`section`,{className:`bg-[#010100] px-6 relative overflow-hidden`,children:(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center`,children:[(0,Y.jsxs)(Z.div,{initial:{opacity:0,x:-50},whileInView:{opacity:1,x:0},viewport:{once:!0},transit
+Occurrence 3 at 412124:
+});function $h(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(qh,{}),(0,Y.jsx)(Qh,{}),(0,Y.jsx)(bh,{}),(0,Y.jsx)(Xh,{}),(0,Y.jsx)(xh,{}),(0,Y.jsx)(Th,{}),(0,Y.jsx)(Jh,{})]})}var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:[(0,Y.jsxs)(`div`,{className:`max-
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Xh' in index.js
+======================================
+Occurrence 1 at 406623:
+ets/3-Diqi_M0J.png`},{id:3,category:`Products`,title:`DASH CAMERA`,image:`/assets/4-BrBsIzLl.png`}],Xh=()=>(0,Y.jsxs)(`section`,{className:`bg-[#010100] py-20 px-6 relative`,children:[(0,Y.jsx)(`div`,{className:`max-w-7xl mx-auto mb-16`,children:(0,Y.jsxs)(`div`,{className:`grid grid-cols-1 lg:grid-cols-2 items-end gap-8`,children:[(0,Y.jsxs)(Z.div,{initial:{opacity:0,y:50},whileInView:{opacity:1,
+Occurrence 2 at 412141:
+return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(qh,{}),(0,Y.jsx)(Qh,{}),(0,Y.jsx)(bh,{}),(0,Y.jsx)(Xh,{}),(0,Y.jsx)(xh,{}),(0,Y.jsx)(Th,{}),(0,Y.jsx)(Jh,{})]})}var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:[(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto`,ch
+
+======================================
+Occurrences of 'xh' in index.js
+======================================
+Occurrence 1 at 368976:
+ 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3`,key:`1xhozi`}]]),Zm=Q(`heart`,[[`path`,{d:`M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5`,key:`mvr1a0`}]]),Qm=Q(`house`,[[`path`,{d:`M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8`,key:`5wwlr5`}],[`path`,{d
+Occurrence 2 at 370606:
+,fill:`currentColor`,key:`qy21gx`}],[`circle`,{cx:`8.5`,cy:`7.5`,r:`.5`,fill:`currentColor`,key:`fotxhn`}]]),ah=Q(`phone-call`,[[`path`,{d:`M13 2a9 9 0 0 1 9 9`,key:`1itnx2`}],[`path`,{d:`M13 6a5 5 0 0 1 5 5`,key:`11nki7`}],[`path`,{d:`M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468
+Occurrence 3 at 382486:
+ca54] -translate-x-full group-hover:translate-x-0 transition-transform duration-300`})]})]})})]})}),xh=()=>(0,Y.jsxs)(`section`,{className:`relative h-[500px] md:h-[600px] w-full overflow-hidden flex items-center justify-center font-sans`,children:[(0,Y.jsx)(Z.div,{initial:{scale:1.2},whileInView:{scale:1},transition:{duration:10,ease:`linear`},className:`absolute inset-0 z-0`,children:(0,Y.jsx)(`
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Th' in index.js
+======================================
+Occurrence 1 at 6340:
+nts)}},e.cacheSignal=function(){return null},e.cloneElement=function(e,t,n){if(e==null)throw Error(`The argument must be a React element, but you passed `+e+`.`);var r=g({},e.props),i=e.key;if(t!=null)for(a in t.key!==void 0&&(i=``+t.key),t)!T.call(t,a)||a===`key`||a===`__self`||a===`__source`||a===`ref`&&t.ref===void 0||(r[a]=t[a]);var a=arguments.length-2;if(a===1)r.children=n;else if(1<a){for(v
+Occurrence 2 at 34940:
+id`,`marker-mid`],[`markerStart`,`marker-start`],[`overlinePosition`,`overline-position`],[`overlineThickness`,`overline-thickness`],[`paintOrder`,`paint-order`],[`panose-1`,`panose-1`],[`pointerEvents`,`pointer-events`],[`renderingIntent`,`rendering-intent`],[`shapeRendering`,`shape-rendering`],[`stopColor`,`stop-color`],[`stopOpacity`,`stop-opacity`],[`strikethroughPosition`,`strikethrough-posit
+Occurrence 3 at 35261:
+`],[`stopOpacity`,`stop-opacity`],[`strikethroughPosition`,`strikethrough-position`],[`strikethroughThickness`,`strikethrough-thickness`],[`strokeDasharray`,`stroke-dasharray`],[`strokeDashoffset`,`stroke-dashoffset`],[`strokeLinecap`,`stroke-linecap`],[`strokeLinejoin`,`stroke-linejoin`],[`strokeMiterlimit`,`stroke-miterlimit`],[`strokeOpacity`,`stroke-opacity`],[`strokeWidth`,`stroke-width`],[`t
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Jh' in index.js
+======================================
+Occurrence 1 at 401159:
+xt-[#010100] transition-all bg-black/30 backdrop-blur-sm`,children:(0,Y.jsx)(Pm,{size:24})})]})]})},Jh=()=>(0,Y.jsxs)(`section`,{className:`bg-[#010100] pb-24 px-6 relative overflow-hidden`,children:[(0,Y.jsx)(`div`,{className:`absolute top-0 right-0 w-96 h-96 bg-[#926a19]/5 blur-[120px] rounded-full pointer-events-none`}),(0,Y.jsx)(`div`,{className:`max-w-7xl mx-auto`,children:(0,Y.jsxs)(`div`,{c
+Occurrence 2 at 412192:
+,{}),(0,Y.jsx)(Qh,{}),(0,Y.jsx)(bh,{}),(0,Y.jsx)(Xh,{}),(0,Y.jsx)(xh,{}),(0,Y.jsx)(Th,{}),(0,Y.jsx)(Jh,{})]})}var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:[(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto`,children:[(0,Y.jsxs)(`div`,{className:`grid grid-cols
+
+======================================
+Occurrences of 'ay' in index.js
+======================================
+Occurrence 1 at 2808:
+er=n||h}var x=b.prototype=new y;x.constructor=b,g(x,v.prototype),x.isPureReactComponent=!0;var S=Array.isArray;function C(){}var w={H:null,A:null,T:null,S:null},T=Object.prototype.hasOwnProperty;function ee(e,n,r){var i=r.ref;return{$$typeof:t,type:e,key:n,ref:i===void 0?null:i,props:r}}function E(e,t){return ee(e.type,t,e.props)}function D(e){return typeof e==`object`&&!!e&&e.$$typeof===t}functio
+Occurrence 2 at 2816:
+var x=b.prototype=new y;x.constructor=b,g(x,v.prototype),x.isPureReactComponent=!0;var S=Array.isArray;function C(){}var w={H:null,A:null,T:null,S:null},T=Object.prototype.hasOwnProperty;function ee(e,n,r){var i=r.ref;return{$$typeof:t,type:e,key:n,ref:i===void 0?null:i,props:r}}function E(e,t){return ee(e.type,t,e.props)}function D(e){return typeof e==`object`&&!!e&&e.$$typeof===t}function O(e){v
+Occurrence 3 at 3948:
+=!0;break;case`object`:switch(e.$$typeof){case t:case n:c=!0;break;case d:return c=e._init,ie(c(e._payload),r,i,a,o)}}if(c)return o=o(e),c=a===``?`.`+ne(e,0):a,S(o)?(i=``,c!=null&&(i=c.replace(te,`$&/`)+`/`),ie(o,r,i,``,function(e){return e})):o!=null&&(D(o)&&(o=E(o,i+(o.key==null||e&&e.key===o.key?``:(``+o.key).replace(te,`$&/`)+`/`)+c)),r.push(o)),1;c=0;var l=a===``?`.`:a+`:`;if(S(e))for(var u=0
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'ey' in index.js
+======================================
+Occurrence 1 at 2960:
+,S:null},T=Object.prototype.hasOwnProperty;function ee(e,n,r){var i=r.ref;return{$$typeof:t,type:e,key:n,ref:i===void 0?null:i,props:r}}function E(e,t){return ee(e.type,t,e.props)}function D(e){return typeof e==`object`&&!!e&&e.$$typeof===t}function O(e){var t={"=":`=0`,":":`=2`};return`$`+e.replace(/[=:]/g,function(e){return t[e]})}var te=/\/+/g;function ne(e,t){return typeof e==`object`&&e&&e.ke
+Occurrence 2 at 3259:
+e(/[=:]/g,function(e){return t[e]})}var te=/\/+/g;function ne(e,t){return typeof e==`object`&&e&&e.key!=null?O(``+e.key):t.toString(36)}function re(e){switch(e.status){case`fulfilled`:return e.value;case`rejected`:throw e.reason;default:switch(typeof e.status==`string`?e.then(C,C):(e.status=`pending`,e.then(function(t){e.status===`pending`&&(e.status=`fulfilled`,e.value=t)},function(t){e.status===
+Occurrence 3 at 3276:
+n(e){return t[e]})}var te=/\/+/g;function ne(e,t){return typeof e==`object`&&e&&e.key!=null?O(``+e.key):t.toString(36)}function re(e){switch(e.status){case`fulfilled`:return e.value;case`rejected`:throw e.reason;default:switch(typeof e.status==`string`?e.then(C,C):(e.status=`pending`,e.then(function(t){e.status===`pending`&&(e.status=`fulfilled`,e.value=t)},function(t){e.status===`pending`&&(e.sta
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Qv' in index.js
+======================================
+Occurrence 1 at 518371:
+ign(e.autoplay,{start:S,stop:C,pause:w,resume:T})}var Lv=`/assets/1-BM0w-DcB.png`,Rv=`/assets/2-N7LVQvQ1.png`,zv=`/assets/3-B_UZUv5E.png`,Bv=`/assets/4-Cwn24WbE.png`,Vv=`/assets/5-CePxLiur.png`,Hv=`/assets/6-DiopXTD9.png`,Uv=`/assets/7-B1UlWk5H.png`,Wv=`/assets/8-BRq7_3a9.png`,Gv=`/assets/9-CviJ0MwZ.png`,Kv=`/assets/10-OYgBGic9.png`,qv=`/assets/11-BF_Mj5b0.png`,Jv=`/assets/12-DsqoCg2Z.png`,Yv=`/as
+Occurrence 2 at 522849:
+a)):n(Math.floor(t))},16);return()=>clearInterval(a)}},[i,e]),(0,Y.jsx)(`span`,{ref:r,children:t})},Qv=()=>{let e=[{id:1,target:`2`,label:`YEARS OF SERVICE`,icon:(0,Y.jsx)(fh,{className:`mb-4 text-[#926a19]/40`,size:32})},{id:2,target:`1400`,label:`HAPPY CUSTOMERS`,icon:(0,Y.jsx)(ph,{className:`mb-4 text-[#926a19]/40`,size:32})},{id:3,target:`1000`,label:`PROJECTS COMPLETED`,icon:(0,Y.jsx)(Hm,{cla
+Occurrence 3 at 537560:
+return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(ay,{}),(0,Y.jsx)(Xv,{}),(0,Y.jsx)(ey,{}),(0,Y.jsx)(Qv,{}),(0,Y.jsx)(ry,{})]})}var sy=`/assets/1-Dpal0BQb.png`,cy=`/assets/10-DugiFrG3.png`,ly=`/assets/11-CM-N17-o.png`,uy=`/assets/12-D1lO8Gyj.png`,dy=`/assets/13-BbsH8YX5.png`,fy=`/assets/14-DJKYkmrd.png`,py=`/assets/15-DypylNuo.png`,my=`/assets/16-Ce827wVm.png`,hy=`/assets/17-lj9arveR.png`,gy=`/asse
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'ry' in index.js
+======================================
+Occurrence 1 at 909:
+ement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrit
+Occurrence 2 at 7608:
+n{$$typeof:u,type:e,compare:t===void 0?null:t}},e.startTransition=function(e){var t=w.T,n={};w.T=n;try{var r=e(),i=w.S;i!==null&&i(n,r),typeof r==`object`&&r&&typeof r.then==`function`&&r.then(C,k)}catch(e){k(e)}finally{t!==null&&n.types!==null&&(t.types=n.types),w.T=t}},e.unstable_useCacheRefresh=function(){return w.H.useCacheRefresh()},e.use=function(e){return w.H.use(e)},e.useActionState=functi
+Occurrence 3 at 10300:
+(){return g?!0:!(e.unstable_now()-T<w)}function E(){if(g=!1,S){var t=e.unstable_now();T=t;var i=!0;try{a:{m=!1,h&&(h=!1,v(C),C=-1),p=!0;var a=f;try{b:{for(b(t),d=n(c);d!==null&&!(d.expirationTime>t&&ee());){var o=d.callback;if(typeof o==`function`){d.callback=null,f=d.priorityLevel;var s=o(d.expirationTime<=t);if(t=e.unstable_now(),typeof s==`function`){d.callback=s,b(t),i=!0;break b}d===n(c)&&r(c
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'Mb' in index.js
+======================================
+Occurrence 1 at 628351:
+all border border-white/10 hover:border-transparent active:scale-95`,children:`Enquire Now`})]})]}),Mb=()=>{let[e,t]=(0,b.useState)(Ab[0].category),n=(0,b.useRef)(null),r=Ab.find(t=>t.category===e)?.items||[],i=e=>{if(t(e),n.current){let e=n.current.getBoundingClientRect().top+window.pageYOffset+-140;window.scrollTo({top:e,behavior:`smooth`})}};return(0,Y.jsxs)(`section`,{className:`bg-[#010100] p
+Occurrence 2 at 633719:
+               }
+            `})]})};function Nb(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(Mb,{}),(0,Y.jsx)(Xv,{})]})}function Pb(){let[e,t]=(0,b.useState)(!1),n=(0,b.useRef)(null),r=(0,b.useRef)(null),i=(0,b.useRef)(null);(0,b.useRef)(null);let a=e=>{e.current&&(e.current.scrollIntoView({behavior:`smooth`,block:`start`}),t(!1))};return(0,Y.jsx)(Y.Fragment,{children:(0,Y.jsxs)(wn,{childre
+
+======================================
+Occurrences of 'Xv' in index.js
+======================================
+Occurrence 1 at 518693:
+YgBGic9.png`,qv=`/assets/11-BF_Mj5b0.png`,Jv=`/assets/12-DsqoCg2Z.png`,Yv=`/assets/13-B2bZ_YX2.png`,Xv=()=>{let e=[{id:1,img:Lv,name:`Brand 1`},{id:2,img:Rv,name:`Brand 2`},{id:3,img:zv,name:`Brand 3`},{id:4,img:Bv,name:`Brand 4`},{id:5,img:Vv,name:`Brand 5`},{id:6,img:Hv,name:`Brand 6`},{id:7,img:Uv,name:`Brand 7`},{id:8,img:Wv,name:`Brand 8`},{id:9,img:Gv,name:`Brand 9`},{id:10,img:Kv,name:`Bran
+Occurrence 2 at 537526:
+4`})]})]})})]})]})};function oy(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(ay,{}),(0,Y.jsx)(Xv,{}),(0,Y.jsx)(ey,{}),(0,Y.jsx)(Qv,{}),(0,Y.jsx)(ry,{})]})}var sy=`/assets/1-Dpal0BQb.png`,cy=`/assets/10-DugiFrG3.png`,ly=`/assets/11-CM-N17-o.png`,uy=`/assets/12-D1lO8Gyj.png`,dy=`/assets/13-BbsH8YX5.png`,fy=`/assets/14-DJKYkmrd.png`,py=`/assets/15-DypylNuo.png`,my=`/assets/16-Ce827wVm.png`,hy=`
+Occurrence 3 at 633736:
+            `})]})};function Nb(){return(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(Mb,{}),(0,Y.jsx)(Xv,{})]})}function Pb(){let[e,t]=(0,b.useState)(!1),n=(0,b.useRef)(null),r=(0,b.useRef)(null),i=(0,b.useRef)(null);(0,b.useRef)(null);let a=e=>{e.current&&(e.current.scrollIntoView({behavior:`smooth`,block:`start`}),t(!1))};return(0,Y.jsx)(Y.Fragment,{children:(0,Y.jsxs)(wn,{children:[(0,Y.jsx)(vh,{
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'ng' in index.js
+======================================
+Occurrence 1 at 347:
+ports),c=(e,n)=>{let r={};for(var i in e)t(r,i,{get:e[i],enumerable:!0});return n||t(r,Symbol.toStringTag,{value:`Module`}),r},l=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`function`)for(var c=r(i),l=0,u=c.length,d;l<u;l++)d=c[l],!a.call(e,d)&&d!==o&&t(e,d,{get:(e=>i[e]).bind(null,d),enumerable:!(s=n(i,d))||s.enumerable});return e},u=(n,r,a)=>(a=n==null?{}:e(i(n)),l(r||!n||!n.__esModule?t(a,`
+Occurrence 2 at 460:
+`Module`}),r},l=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`function`)for(var c=r(i),l=0,u=c.length,d;l<u;l++)d=c[l],!a.call(e,d)&&d!==o&&t(e,d,{get:(e=>i[e]).bind(null,d),enumerable:!(s=n(i,d))||s.enumerable});return e},u=(n,r,a)=>(a=n==null?{}:e(i(n)),l(r||!n||!n.__esModule?t(a,`default`,{value:n,enumerable:!0}):a,n)),d=e=>a.call(e,`module.exports`)?e[`module.exports`]:l(t({},`__esModule`,{
+Occurrence 3 at 3288:
+t[e]})}var te=/\/+/g;function ne(e,t){return typeof e==`object`&&e&&e.key!=null?O(``+e.key):t.toString(36)}function re(e){switch(e.status){case`fulfilled`:return e.value;case`rejected`:throw e.reason;default:switch(typeof e.status==`string`?e.then(C,C):(e.status=`pending`,e.then(function(t){e.status===`pending`&&(e.status=`fulfilled`,e.value=t)},function(t){e.status===`pending`&&(e.status=`rejecte
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'rg' in index.js
+======================================
+Occurrence 1 at 5661:
+eption`,e);return}console.error(e)},A={map:ae,forEach:function(e,t,n){ae(e,function(){t.apply(this,arguments)},n)},count:function(e){var t=0;return ae(e,function(){t++}),t},toArray:function(e){return ae(e,function(e){return e})||[]},only:function(e){if(!D(e))throw Error(`React.Children.only expected to receive a single React element child.`);return e}};e.Activity=f,e.Children=A,e.Component=v,e.Fra
+Occurrence 2 at 6235:
+function(e){return w.H.useMemoCache(e)}},e.cache=function(e){return function(){return e.apply(null,arguments)}},e.cacheSignal=function(){return null},e.cloneElement=function(e,t,n){if(e==null)throw Error(`The argument must be a React element, but you passed `+e+`.`);var r=g({},e.props),i=e.key;if(t!=null)for(a in t.key!==void 0&&(i=``+t.key),t)!T.call(t,a)||a===`key`||a===`__self`||a===`__source`|
+Occurrence 3 at 6345:
+},e.cacheSignal=function(){return null},e.cloneElement=function(e,t,n){if(e==null)throw Error(`The argument must be a React element, but you passed `+e+`.`);var r=g({},e.props),i=e.key;if(t!=null)for(a in t.key!==void 0&&(i=``+t.key),t)!T.call(t,a)||a===`key`||a===`__self`||a===`__source`||a===`ref`&&t.ref===void 0||(r[a]=t[a]);var a=arguments.length-2;if(a===1)r.children=n;else if(1<a){for(var o=
+... (stopping after 3 occurrences)
+
+======================================
+Occurrences of 'vh' in index.js
+======================================
+Occurrence 1 at 236598:
+ `).length===1,parse:parseFloat,transform:t=>`${t}${e}`}),pi=fi(`deg`),mi=fi(`%`),P=fi(`px`),hi=fi(`vh`),gi=fi(`vw`),_i={...mi,parse:e=>mi.parse(e)/100,transform:e=>mi.transform(e*100)},vi={test:ai(`hsl`,`hue`),parse:oi(`hue`,`saturation`,`lightness`),transform:({hue:e,saturation:t,lightness:n,alpha:r=1})=>`hsla(`+Math.round(e)+`, `+mi.transform(ti(t))+`, `+mi.transform(ti(n))+`, `+ti($r.transform
+Occurrence 2 at 357482:
+t:e.endsWith(`%`)?e=t/100:e.endsWith(`vw`)?r=t/100*document.documentElement.clientWidth:e.endsWith(`vh`)?r=t/100*document.documentElement.clientHeight:e=t}return typeof e==`number`&&(r=t*e),n+r}var Ip=[0,0];function Lp(e,t,n,r){let i=Array.isArray(e)?e:Ip,a=0,o=0;return typeof e==`number`?i=[e,e]:typeof e==`string`&&(e=e.trim(),i=e.includes(` `)?e.split(` `):[e,Pp[e]?e:`0`]),a=Fp(i[0],n,r),o=Fp(i[
+Occurrence 3 at 373910:
+.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z`,key:`1xq2db`}]]),_h=`/assets/1-CubqrEdA.png`,vh=()=>{let[e,t]=(0,b.useState)(!1),n=[{name:`Home`,href:`/`},{name:`About`,href:`/about`},{name:`Products`,href:`/products`},{name:`Our Gallery`,href:`/gallery`},{name:`Contact`,href:`/contact`}];return(0,Y.jsxs)(`header`,{className:`fixed w-full z-[100] font-sans`,children:[(0,Y.jsx)(`div`,{classN
+... (stopping after 3 occurrences)

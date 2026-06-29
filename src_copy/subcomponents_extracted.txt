@@ -1,0 +1,86 @@
+
+======================================
+Subcomponent 'qh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Qh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'bh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Xh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'xh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Th' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Jh' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'ay' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'ey' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Qv' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'ry' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Mb' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'Xv' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'ng' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'rg' in index.js
+======================================
+Could not find definition
+
+======================================
+Subcomponent 'eg' in index.js
+======================================
+Found variable definition at position 412202
+var eg=()=>{let e=()=>{window.scrollTo({top:0,behavior:`smooth`})};return(0,Y.jsxs)(`footer`,{className:`bg-[#010100] pt-20 pb-10 px-6 relative border-t border-white/5 font-sans`,children:[(0,Y.jsxs)(`div`,{className:`max-w-7xl mx-auto`,children:[(0,Y.jsxs)(`div`,{className:`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16`,children:[(0,Y.jsxs)(`div`,{className:`flex flex-col gap-6`,children:[(0,Y.jsx)(`div`,{className:`h-16 w-auto overflow-hidden`,children:(0,Y.jsx)(`img`,{src:_h,alt:`City Car Decors`,className:`h-full object-contain`})}),(0,Y.jsx)(`p`,{className:`text-gray-400 text-sm leading-relaxed`,children:`City Car Decors is the best auto accessories shop in Madurai, offering multi-branded car accessories with expert installation to enhance your car’s style, comfort, and performance.`}),(0,Y.jsxs)(`a`,{href:`tel:+919363913334`,className:`flex items-center gap-5 mt-4`,children:[(0,Y.jsx)(`div`,{className:`w-8 h-8 bg-[#f0ca54] rounded-full flex items-center justify-center text-[#010100] shadow-[0_0_20px_rgba(240,202,84,0.3)]`,children:(0,Y.jsx)(oh,{size:12,fill:`currentColor`})}),(0,Y.jsx)(`span`,{className:`text-white text-1xl font-black tracking-tighter`,children:`9363913334`})]}),(0,Y.jsxs)(`a`,{href:`tel:+919363913335`,className:`flex items-center gap-5`,children:[(0,Y.jsx)(`div`,{className:`w-8 h-8 bg-[#f0ca54] rounded-full flex items-center justify-center text-[#010100] shadow-[0_0_20px_rgba(240,202,84,0.3)]`,children:(0,Y.jsx)(oh,{size:12,fill:`currentC
+
+======================================
+Subcomponent 'vh' in index.js
+======================================
+Could not find definition
